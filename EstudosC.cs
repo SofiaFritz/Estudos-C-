@@ -1,3 +1,5 @@
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 - API ASP.NET Core:
 
 ControllerBase: Classe base dos Controllers.
@@ -11,7 +13,7 @@ ControllerBase: Classe base dos Controllers.
 
 [FromBody]: Recebe dados enviados no corpo da requisição.
 
----
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   
 - Classes e Estruturas:
 
@@ -27,6 +29,8 @@ public: Pode ser acessado de qualquer lugar.
 private: Só pode ser acessado dentro da própria classe.
 readonly: Permite atribuição apenas na declaração ou no construtor.
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  
 - Propriedades:
 
 get: Lê o valor.
@@ -52,6 +56,8 @@ Guid.NewGuid(): Gera um identificador único.
 void: Método sem retorno
 
 Métodos: Retorna um valor.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - Coleções e LINQ:
 
@@ -106,11 +112,15 @@ NotEmpty(): Campo obrigatório.
 GreaterThan(): Maior que.
 WithMessage(): Mensagem personalizada.
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 - Retornos HTTP:
 
 Ok(): HTTP 200. ("A requisição foi executada com sucesso e os dados serão retornados.")
 Created(): HTTP 201. ("O registro foi criado com sucesso.")
 NoContent(): HTTP 204. ("A operação foi executada com sucesso, mas não há dados para retornar.")
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 - Valores Numéricos:
 
@@ -119,11 +129,15 @@ f: Indica que o número é um float. (Ocupa 4 bytes. - 6 a 7 casas decimais de p
 d: Indica que o número é um double. (Ocupa 8 bytes. - 15 a 16 casas decimais de precisão)
 l: Indica um long.
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 - Conceitos Arquiteturais: 
 
 Request: Objeto recebido pela API.
 Response: Objeto retornado pela API.
 UseCase: Classe responsável pela regra de negócio.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Entity: Representa uma entidade do domínio.
 EntityBase: Classe base compartilhada pelas entidades.
